@@ -10,5 +10,9 @@ Sovellus tule olemaan asp.netillä toteutettu perus reseptikirja, joka on omaan 
 
 ##Use Case
 
+![Usecase](http://student.labranet.jamk.fi/~H8404/images/cookbook_usecase.JPG)
+
+
+
 
 
