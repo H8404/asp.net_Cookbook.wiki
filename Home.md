@@ -6,7 +6,7 @@ Sovellus tule olemaan aspnetillä toteutettu perus reseptikirja, joka on omaan k
 
 Sovellus pyritään toteuttamaan 3-kerros arkkitehtuurin mukaan
 
-![3-layer](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimg/3-tier.JPG)
+![3-layer](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimg/3-tier.jpg)
 
 ##Mockup
 
