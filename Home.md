@@ -2,7 +2,7 @@
 
 ##Lyhyt kuvaus
 
-Sovellus tule olemaan aspnetillä toteutettu perus reseptikirja, joka on omaan käyttöön tarkoitettu. Sovelluksen avulla voi tallentaa reseptejä mysql tietokantaan ja reseptejä voi myös selata. Sovellukseen liitetään myös resepti API, jonka avulla voi hakea lisää reseptejä, jos omista resepteistä ei löydy sopivaa.
+Sovellus tule olemaan aspnetillä toteutettu perus reseptikirja, joka on omaan käyttöön tarkoitettu. Sovelluksen avulla voi tallentaa reseptejä mysql tietokantaan ja reseptejä voi myös selata. Sovellukseen liitetään myös resepti API, jonka avulla voi hakea lisää reseptejä, jos omista resepteistä ei löydy sopivaa. Käytettävä API voisi olla [BigOven API](http://api2.bigoven.com/), mutta tämä on maksullinen, joten etsin vielä ilmaista vaihtoehtoa.
 
 ##Mockup
 
