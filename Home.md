@@ -6,7 +6,7 @@ Sovellus tule olemaan aspnetillä toteutettu perus reseptikirja, joka on omaan k
 
 Sovellus pyritään toteuttamaan 3-kerros arkkitehtuurin mukaan
 
-![3-layer](https://www.google.fi/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjC_K2ynvbPAhUtSJoKHVHVBVsQjRwIBw&url=https%3A%2F%2Fweblogs.asp.net%2Ffredriknormen%2Fusing-web-services-in-a-3-tier-architecture&psig=AFQjCNGTbrBZe4mK0oU-RyAKn1oL-LoeGw&ust=1477494545909733)
+![3-layer](http://csharpcorner.mindcrackerinc.netdna-cdn.com/UploadFile/4d9083/create-and-implement-3-tier-architecture-in-Asp-Net/Images/3%20tier%20architecture.jpg)
 
 ##Mockup
 
