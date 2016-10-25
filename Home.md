@@ -1,4 +1,4 @@
-#Sovelluksen speksi
+![juu](http://student.labranet.jamk.fi/~H8404/images/reseptiActivity.png)#Sovelluksen speksi
 
 ##Lyhyt kuvaus
 
