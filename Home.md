@@ -1,4 +1,6 @@
-![juu](http://student.labranet.jamk.fi/~H8404/images/reseptiActivity.png)#Sovelluksen speksi
+![juu](http://d39kbiy71leyho.cloudfront.net/wp-content/uploads/2016/05/09170020/cats-politics-TN.jpg)
+
+#Sovelluksen speksi
 
 ##Lyhyt kuvaus
 
