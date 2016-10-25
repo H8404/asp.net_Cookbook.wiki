@@ -10,7 +10,7 @@ Sovellus tule olemaan asp.netillä toteutettu perus reseptikirja, joka on omaan 
 
 ##Use Case
 
-![Usecase](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimages/cookbook_usecase.JPG)
+![Usecase](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimg/cookbook_usecase.JPG)
 
 
 
