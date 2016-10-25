@@ -19,7 +19,8 @@ Mysql teitokannan hahmoittelu
 ![ermodel](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimg/ermodel.JPG)
 
 ##Aikataulu
-
+| VIIKKO | AIHE | AIKA |
+| ------------- |:-------------:| -----:|
 | VIIKKO 43 | Suunnittelu ja tietokannan toteutus | 6h |
 | VIIKKO 44 | Käyttöliittymän toteutusta ja käyttäjän autentikointi | 10h | 
 | Viikko 45 | Tiedon lisääminen tietokantaan | 10h |
