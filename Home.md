@@ -20,11 +20,13 @@ Mysql teitokannan hahmoittelu
 
 ##Aikataulu
 
-|   |   |   |   |   |
-|---|---|---|---|---|
-|   |   |   |   |   |
-|   |   |   |   |   |
-|   |   |   |   |   |
+| VIIKKO 43 | Suunnittelu ja tietokannan toteutus | 6h |
+| VIIKKO 44 | Käyttöliittymän toteutusta ja käyttäjän autentikointi | 10h | 
+| Viikko 45 | Tiedon lisääminen tietokantaan | 10h |
+| VIIKKO 46 | Tiedon hakeminen tietokannasta| 10h |
+| VIIKKO 47 | Tiedon hakeminen tietokannasta| 10h |
+| VIIKKO 48 | API:n lisääminen sovellukseen | 6h |
+| VIIKKO 49 | Viimmeistely, loppuraportti ja palautus | 6h |
 
 
 
