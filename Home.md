@@ -1,5 +1,3 @@
-![juu](http://d39kbiy71leyho.cloudfront.net/wp-content/uploads/2016/05/09170020/cats-politics-TN.jpg)
-
 #Sovelluksen speksi
 
 ##Lyhyt kuvaus
@@ -12,7 +10,7 @@ Sovellus tule olemaan asp.netillä toteutettu perus reseptikirja, joka on omaan 
 
 ##Use Case
 
-![Usecase](http://student.labranet.jamk.fi/~H8404/images/reseptiActivity.png)
+![Usecase](https://github.com/H8404/asp.net_Cookbook/blob/master/wikiimages/cookbook_usecase.JPG)
 
 
 
